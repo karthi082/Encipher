@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--descent selector -->
+        <div>
+            <p>Inside paragraph</p>
+        </div>
+        <div>
+            <p>Outside paragraph</p>
+        </div>
+        <style>
+            div p{
+                color:red;
+
+            }
+        </style>
+        <!-- child selector-->
+         <div>
+            <p>Child para</p>
+            <span>
+                <p>Inner para</p>
+            </span>
+         </div>
+         <style>
+            div > p{
+                color: blue;
+            }
+         </style>
+         <!--Adjaent sibling-->
+         <h2>Title</h2>
+         <p>First para</p>
+         <p>Second para</p>
+         <style>
+            h2+p{
+                color: green;
+            }
+            
+         </style>
+         <!--General sibling-->
+         <h1>Title</h1>
+         <p>Karthik 1</p>
+         <p>Karthik 2</p>
+         <style>
+            h1~p{
+                color: purple;
+            }
+         </style>
+         <!--opacity-->
+         <h1>Kl rahul</h1>
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRffKU88iTkY7bvKgEFbNZ_qqWHlux5OMg_1g&s">
+         <style>
+            img{
+                opacity:0.5
+            }
+         </style>
+         <!--Pseudo class-->
+         <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRffKU88iTkY7bvKgEFbNZ_qqWHlux5OMg_1g&s">
+         click me</a>
+         <input type="text">
+         <style>
+            a:hover{
+                color: brown;
+            }
+            input:focus{
+                border:2px solid blue;
+            }
+            a:visited{
+                color: purple;
+            }
+         </style>
+         <!--Pseudo element-->
+         <p class="txt">Hello World</p>
+         <style>
+            .txt::first-letter{
+                font-size: 35px;
+                color: red;
+            }
+            .txt::first-line{
+                font-weight: bold;
+            }
+            .txt::before{
+                content: "*";
+            }
+            .txt::after{
+                content: "@";
+            }
+         </style>
+         
+         
+
+</body>
+</html>
